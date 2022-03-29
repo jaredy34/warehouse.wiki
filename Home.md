@@ -5,6 +5,15 @@ _Note - This Project was created to help me understand software architecture, di
 
 A Warehouse Management Software product that manages the incoming/outgoing orders from Vendors & Suppliers and the inventory levels of the products as they come in/out of the warehouse.
 
+**Technologies Used**
+* Version Control - Git
+* Build Tool - Gradle
+* Rest API Framework - Spring Boot
+* Eventing Framework - Apache Kafka
+* UI Framework - React
+* Infrastructure Software - Docker
+* Deployment - Kubernetes
+
 ## High Level Architecture Design
 
 ## Low Level Architecture Design
